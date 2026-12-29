@@ -1,0 +1,1 @@
+# SafeHear ProGuard rules
